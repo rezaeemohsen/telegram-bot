@@ -1,0 +1,30 @@
+<Solution>
+  <Folder Name="/ClanManengment/" />
+  <Folder Name="/ClanManengment/Application/">
+    <Project Path="Application.ClanManagment/Application.ClanManagment.csproj" Id="2682b7d0-9e61-42cc-bf71-2b03f1944dfa" />
+    <Project Path="Application.ContractClanManagment/Application.ContractClanManagment.csproj" />
+  </Folder>
+  <Folder Name="/ClanManengment/Domain/">
+    <Project Path="Domain.ClanManagment/Domain.ClanManagment.csproj" />
+  </Folder>
+  <Folder Name="/ClanManengment/Infrastructure/">
+    <Project Path="ClanManagment.Infrastructure.EFCore/ClanManagment.Infrastructure.EFCore.csproj" Id="5f234d5d-aeeb-48c3-bf75-e3deaeb88da8" />
+    <Project Path="UserManagment.Configuration/ClanManagment.Configuration.csproj" Id="46d1e1e2-e982-4205-bce8-e2269e22f44d" />
+  </Folder>
+  <Folder Name="/QueryManangment/">
+    <Project Path="Contract.QueryManangment/Contract.QueryManangment.csproj" Id="af60815b-4d4c-47b9-ba0d-1d10e8f158f2" />
+    <Project Path="Query.QueryManangment/Query.QueryManangment.csproj" Id="899073dd-b628-466a-aad8-d1284e48f52b" />
+  </Folder>
+  <Folder Name="/ToolsManangment/" />
+  <Folder Name="/ToolsManangment/Application/">
+    <Project Path="ApplicationTools.ContractManangment/ApplicationTools.ContractManangment.csproj" Id="c71db09b-a169-4ae3-8a98-646812e894df" />
+    <Project Path="ApplicationTools.Manangment/ApplicationTools.Manangment.csproj" Id="6b204ab1-bfad-45c0-8574-f1a85090cf02" />
+  </Folder>
+  <Folder Name="/ToolsManangment/Domain/">
+    <Project Path="DomainTools.Manangment/DomainTools.Manangment.csproj" Id="cb1d3afb-6f6e-4787-bc5c-6e3a6ac659d0" />
+  </Folder>
+  <Folder Name="/ToolsManangment/Infrastructure/">
+    <Project Path="Infrastructure.ToolsManangment/Infrastructure.ToolsManangment.csproj" Id="de8ce7c3-f9f9-456b-9178-971a9209a4f6" />
+  </Folder>
+  <Project Path="Clan/Clan.csproj" Id="b88ebc1c-16c8-4b11-91ea-0a6276aeedeb" />
+</Solution>
